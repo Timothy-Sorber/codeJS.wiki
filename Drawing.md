@@ -11,4 +11,4 @@
 * textVAlign(alignmode) - Change text vertical alignment
 * textAlign(halign, valign) - Change text alignment
 * drawText(x, y, color?, font?)
-* font - {size:<font size>, family:<name of font>}
+* font - {size:(font size), family:(name of font)}
